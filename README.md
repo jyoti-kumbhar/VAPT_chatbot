@@ -2,6 +2,8 @@
 
 Dataset-based Streamlit chatbot providing plain-English, Hindi, and Marathi explanations for CVEs, CWEs, and MITRE ATT&CK techniques.
 
+**Live Demo:** [https://vaptchatbot-lhzfym4qfnun9zeu5eagun.streamlit.app/](https://vaptchatbot-lhzfym4qfnun9zeu5eagun.streamlit.app/)
+
 ## Run Locally
 
 ```bash

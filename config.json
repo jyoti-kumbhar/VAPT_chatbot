@@ -1,0 +1,1 @@
+{"vocab_size": 30000, "num_cwe": 205, "num_attack": 361, "max_len": 192, "d_model": 128}

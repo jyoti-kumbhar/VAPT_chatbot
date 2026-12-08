@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Exclude uncompressed files >100 MB (compressed .csv.gz and .npz are tracked instead)
+records.csv
+tfidf_matrix.joblib
